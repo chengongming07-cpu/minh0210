@@ -1,0 +1,102 @@
+/* Dark modern theme for Tran Cong Minh portfolio */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #121212;
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.header {
+    text-align: center;
+    border-bottom: 3px solid #1e90ff; /* blue accent */
+    padding-bottom: 20px;
+}
+
+h1, h2, h3 {
+    color: #ffffff;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #cccccc;
+}
+
+a {
+    color: #1e90ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills-list li {
+    background-color: #1e90ff;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.project, .experience-item, .future-goals, .certifications {
+    background-color: #1b1b1b;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 25px 0;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+ul {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.future-goals ul li, .project ul li, .experience-item ul li {
+    margin-bottom: 6px;
+}
+
+strong {
+    color: #ffffff;
+}
+
+.em {
+    color: #1e90ff;
+}
+
+/* Spacing adjustments */
+.project {
+    margin: 20px 0;
+    padding: 25px;
+}
+
+.experience-item {
+    margin: 20px 0;
+    padding: 25px;
+}
+
+.certifications ul li {
+    margin-bottom: 6px;
+}
+
+.contact a {
+    color: #1e90ff;
+}
